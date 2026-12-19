@@ -20,10 +20,10 @@
 
 | Project | What it is | Stack | Status |
 |---|---|---|---|
-| **LogLens** | Real-time log analytics & observability platform (mini Datadog) — Kafka ingest, ES hot/warm tiers, S3 cold storage, alert engine, AI incident summaries | Java 21 · Spring Boot · Kafka · Elasticsearch · S3 · Angular · FastAPI | 🚧 building |
-| **Event-Driven Order Platform** | Saga + transactional outbox microservices with Debezium CDC, idempotent consumers, hybrid semantic search | Spring Boot · Kafka · Postgres · Debezium · Redis · pgvector | 📋 planned |
-| **Serverless Document Processing** | S3 → Lambda extraction pipeline, DynamoDB single-table design, Step Functions, Bedrock RAG | AWS (Lambda, DynamoDB, SQS, Step Functions) · Terraform | 📋 planned |
-| **Redis clone** | RESP protocol, TTL, AOF persistence, replication — plus HNSW vector similarity search | Java | 📋 planned |
+| [**LogLens**](https://github.com/tejasgta/loglens) | Real-time log analytics & observability platform (mini Datadog) — Kafka ingest, ES hot/warm tiers, S3 cold storage, alert engine, AI incident summaries | Java 21 · Spring Boot · Kafka · Elasticsearch · S3 · Angular · FastAPI | 🚧 building |
+| [**Event-Driven Order Platform**](https://github.com/tejasgta/event-driven-order-platform) | Saga + transactional outbox microservices with Debezium CDC, idempotent consumers, hybrid semantic search | Spring Boot · Kafka · Postgres · Debezium · Redis · pgvector | 🚧 building |
+| [**Serverless Document Processing**](https://github.com/tejasgta/serverless-doc-processing) | S3 → Lambda extraction pipeline, DynamoDB single-table design, Step Functions, Bedrock RAG | AWS (Lambda, DynamoDB, SQS, Step Functions) · Terraform | 🚧 building |
+| [**Redis clone**](https://github.com/tejasgta/redis-clone) | RESP protocol, TTL, AOF persistence, replication — plus HNSW vector similarity search | Java | 🚧 building |
 
 ### Practice & notes
 
